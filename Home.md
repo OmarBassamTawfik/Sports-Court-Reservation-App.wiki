@@ -1,0 +1,5 @@
+# Welcome to the Sports-Court-Reservation-App wiki!
+## Project Idea:
+The Sports Court Reservation is designed to ease the booking process for various sports courts like tennis, basketball, football and volleyball, by allowing users to view availability, make reservations, and manage bookings easily through web platform. This application is mainly focused on sports facilities, community centers, schools, and private sports clubs, aiming to reduce double-booking issues and improve the overall user experience for both court managers and players.
+## Problem Statement:
+Finding and booking sports courts can often be challenging due to old reservation methods, lack of real-time availability, and manual coordination. For facilities, managing reservations, cancellations, and payments manually is time-consuming and can have some errors, leading to user dissatisfaction. This system will simplify the reservation process, providing users with a transparent, user-friendly experience while enabling the facility (courts) managers to make their operations easier.
