@@ -6,6 +6,8 @@
 ![Arch Diagram](https://github.com/user-attachments/assets/7e98a2db-14e1-4820-acf3-dddfec916191)
 # Sequence Diagram
 ![output](https://github.com/user-attachments/assets/ee79894d-6603-4600-902e-18f8c235cab9)
+# UML Diagram
+![sports_court_uml_clear](https://github.com/user-attachments/assets/013ea5d7-f0d7-47c3-91dd-bf681fe4b35c)
 
 
 
